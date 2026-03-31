@@ -1,0 +1,8 @@
+transformers
+peft
+tqdm
+datasets
+torch
+pandas
+trl
+transformers
